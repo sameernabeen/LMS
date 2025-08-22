@@ -28,7 +28,7 @@ Auth: JWT
 
 ⚙️ Setup
 # Clone repo
-git clone https://github.com/anjali-rayy/LMS-LEARN.git
+git clone https://github.com/sameernabeen/LMS.git
 cd LMS-LEARN
 
 # Install client & server deps
